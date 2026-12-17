@@ -15,7 +15,6 @@ permissions: {}
 jobs:
   bump:
     name: Bump
-    # yamllint disable-line rule:line-length
     uses: craigsloggett/github-workflows/.github/workflows/update-terraform-provider.yml@0efb636aaa7d81ee74c43bef37c53a7d9820f695 # v0.1.1
     with:
       tools: |

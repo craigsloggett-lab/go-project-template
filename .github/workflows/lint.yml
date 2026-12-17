@@ -32,6 +32,17 @@ jobs:
       - name: Lint YAML Files
         uses: craigsloggett/lint-yaml@6cd5f544a69c1d23123491deedb56e845a756307 # v1.2.0
 
+  vale:
+    name: Prose
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Lint Prose
+        uses: craigsloggett/lint-prose@3b733c48ba6e94de9ec9cbd33002cf798fa7ae87 # v0.2.2
+
   golangci-lint:
     name: Go
     runs-on: ubuntu-24.04
@@ -64,7 +75,7 @@ jobs:
           go-version-file: go.mod
 
       - name: Check go.mod and go.sum
-        # Replace with "git diff --exit-code go.mod go.sum" after adding dependencies.
+        # Replace with `git diff --exit-code go.mod go.sum` after adding dependencies.
         run: |
           go mod tidy
           git diff --exit-code go.mod
