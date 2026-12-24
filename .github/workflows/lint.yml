@@ -41,7 +41,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Lint Prose
-        uses: craigsloggett/lint-prose@3b733c48ba6e94de9ec9cbd33002cf798fa7ae87 # v0.2.2
+        uses: craigsloggett/lint-prose@257e0ce367b720d11461a920f3b1142aa2c570b7 # v0.2.3
 
   golangci-lint:
     name: Go
